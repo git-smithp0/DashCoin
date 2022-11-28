@@ -22,6 +22,8 @@ import com.mathroda.common.components.CommonTopBar
 import com.mathroda.common.navigation.Screens
 import com.mathroda.common.theme.LighterGray
 import com.mathroda.favorite_coins.FavoriteCoinsViewModel
+import com.mathroda.favorite_coins.components.common.MarketStatusBar
+import com.mathroda.favorite_coins.components.common.WatchlistItem
 
 @ExperimentalFoundationApi
 @ExperimentalMaterialApi
